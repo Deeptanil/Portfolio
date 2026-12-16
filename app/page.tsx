@@ -26,7 +26,7 @@ const Home = () => {
       <link rel="preload" href="/Stone_Pickaxe.png" as="image" type="image/png" />
       <nav
         aria-label="Engineering Blog and Tools"
-        className="fixed top-2.5 right-11 sm:top-[27px] sm:right-16 z-40 flex items-center gap-2.5 sm:gap-4 text-[10px] sm:text-xs tracking-wider uppercase font-minecraft-regular text-white/60"
+        className="fixed top-2 right-11 sm:top-6 sm:right-16 h-6 z-40 flex items-center gap-2.5 sm:gap-4 text-[10px] sm:text-xs leading-none tracking-wider uppercase font-minecraft-regular text-white/60"
         style={{ textShadow: '1px 1px 0px #000000' }}
       >
         <a
