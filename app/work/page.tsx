@@ -933,6 +933,26 @@ export default function WorkPage() {
             </a>
             <EmailButton />
           </div>
+          <div
+            className="pt-3 flex flex-wrap justify-center items-center gap-x-4 gap-y-2 text-[11px] sm:text-xs tracking-wider uppercase font-minecraft-regular text-white/70"
+            style={{ textShadow: '1px 1px 0px #000000' }}
+          >
+            <a href="https://blog.deeptanil.in" target="_blank" rel="noopener noreferrer" className="hover:text-[#ffff55] transition-colors">
+              Engineering Blog
+            </a>
+            <span className="text-white/30 select-none" aria-hidden="true">•</span>
+            <a href="https://blog.deeptanil.in/tools" target="_blank" rel="noopener noreferrer" className="hover:text-[#ffff55] transition-colors">
+              Engineering Tools
+            </a>
+            <span className="text-white/30 select-none" aria-hidden="true">•</span>
+            <a href="https://blog.deeptanil.in/compare" target="_blank" rel="noopener noreferrer" className="hover:text-[#ffff55] transition-colors">
+              Architecture Comparisons
+            </a>
+            <span className="text-white/30 select-none" aria-hidden="true">•</span>
+            <a href="https://blog.deeptanil.in/errors" target="_blank" rel="noopener noreferrer" className="hover:text-[#ffff55] transition-colors">
+              Error Playbooks
+            </a>
+          </div>
           <p
             className="text-white text-xs sm:text-sm tracking-widest uppercase font-minecraft-regular opacity-80"
             style={{ textShadow: '1px 1px 0px #000000' }}

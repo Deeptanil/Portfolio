@@ -489,6 +489,23 @@ export default function AboutPage() {
               <span>{preventOrphans("WhatsApp Chat")}</span>
             </a>
             <EmailButton />
+            <a
+              href="https://blog.deeptanil.in/about"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center min-w-[150px] h-[38px] px-5 select-none font-minecraft-regular text-xs text-white hover:text-[#ffff55] hover:bg-[#8b8b8b] transition-colors cursor-pointer active:translate-y-[1px]"
+              style={{
+                backgroundColor: '#707070',
+                border: '2px solid #000000',
+                outline: 'none',
+                boxShadow: 'inset 2px 2px 0px 0px #ffffff, inset -2px -2px 0px 0px #373737',
+                fontFamily: '"Minecraft Regular", "MinecraftRegular-Bmg3", monospace',
+                textShadow: '2px 2px 0px #373737',
+                imageRendering: 'pixelated',
+              }}
+            >
+              <span>{preventOrphans("Engineering Blog")}</span>
+            </a>
           </div>
           <div className="pt-4">
             <CreditsPopup />

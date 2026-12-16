@@ -129,7 +129,8 @@ export default function RootLayout({
     "image": `${baseUrl}/Deeptanil.webp`,
     "sameAs": [
       "https://linkedin.com/in/deeptanil",
-      "https://github.com/Deeptanil"
+      "https://github.com/Deeptanil",
+      "https://blog.deeptanil.in"
     ],
     "alumniOf": {
       "@type": "CollegeOrUniversity",
