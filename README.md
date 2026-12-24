@@ -1,4 +1,4 @@
-# Portfolio
+![Portfolio](.github/social-preview.png)
 
 Personal developer portfolio and engineering showcase for Deeptanil Sinha.
 
